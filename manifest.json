@@ -1,0 +1,20 @@
+{
+  "name": "TGME System",
+  "short_name": "TGME",
+  "start_url": "http://localhost/tgme_system/index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007bff",
+  "icons": [
+    {
+      "src": "http://localhost/tgme_system/assets/img/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "http://localhost/tgme_system/assets/img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+} 
